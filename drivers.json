@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "upstreamRepo": "The412Banner/Banners-Turnip",
+  "mirrorRepo": "andTDWF/uproot-turnip",
+  "tag": "v27.0.0-20261224-r2",
+  "generatedAt": "2026-12-24T15:43:28Z",
+  "variants": {
+    "Standard": {
+      "slug": "standard",
+      "description": {
+        "en": "Adreno 6xx / 7xx (Snapdragon 8 Gen 3 & earlier)"
+      },
+      "host": {
+        "name": "Turnip-v27.0.0-20261224-r2.zip",
+        "size": 1569964,
+        "sha256": "d7b8a7e56e24e7c3b14b2ca20fe532eafbd7016f1d4281e6ddd72a2eb0feb1fd",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2.zip"
+      },
+      "guest": {
+        "name": "Turnip-v27.0.0-20261224-r2-Linux.zip",
+        "size": 2136417,
+        "sha256": "046f9aec46528247ca31f017d5cebe35aba485b9d133915472853c4ff7c8b947",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Linux.zip"
+      }
+    },
+    "A8xx": {
+      "slug": "a8xx",
+      "description": {
+        "en": "Adreno 810/812/825/829/830/840/850 (Snapdragon 8 Elite, experimental)"
+      },
+      "host": {
+        "name": "Turnip-v27.0.0-20261224-r2-A8xx.zip",
+        "size": 2699829,
+        "sha256": "643fbcd977bb806c9d4bd8433f362c304ba80b3537b65507a64b3fdbec9faf83",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-A8xx.zip"
+      },
+      "guest": {
+        "name": "Turnip-v27.0.0-20261224-r2-A8xx-Linux.zip",
+        "size": 3308617,
+        "sha256": "b36a4e5254745ed13cde89b886446c781bc622fa455b21e4a865ed0aad0d3db0",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-A8xx-Linux.zip"
+      }
+    },
+    "710-720-Test": {
+      "slug": "710-720-test",
+      "description": {
+        "en": "Adreno 710/720/722 (experimental)"
+      },
+      "host": {
+        "name": "Turnip-v27.0.0-20261224-r2-710-720-Test.zip",
+        "size": 2643249,
+        "sha256": "8b39c80fe7fa3ce9bec52cc40f6be86fda896c460b0286828d86b7bc54a46b7a",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-710-720-Test.zip"
+      },
+      "guest": {
+        "name": "Turnip-v27.0.0-20261224-r2-710-720-Test-Linux.zip",
+        "size": 3221910,
+        "sha256": "656319a8a174fa7a5513ea2d4cc90860c923d30177238be7597a59de43697643",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-710-720-Test-Linux.zip"
+      }
+    },
+    "8G2-OneUI": {
+      "slug": "8g2-oneui",
+      "description": {
+        "en": "Adreno 740 (Snapdragon 8 Gen 2) One UI flicker fix"
+      },
+      "host": {
+        "name": "Turnip-v27.0.0-20261224-r2-8G2-OneUI.zip",
+        "size": 2643256,
+        "sha256": "09476454a523ad2a88d3de9991dd13dabffdd280732a478866e1613a4c4290d2",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-8G2-OneUI.zip"
+      },
+      "guest": {
+        "name": "Turnip-v27.0.0-20261224-r2-8G2-OneUI-Linux.zip",
+        "size": 3221817,
+        "sha256": "b7c48385dbdf8d8be51c90c68bda867137d16127f05c0f32a0d7ef82c9c2f25a",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-8G2-OneUI-Linux.zip"
+      }
+    },
+    "Banners-AIO": {
+      "slug": "banners-aio",
+      "description": {
+        "en": "All-in-One Adreno bundle (6xx/7xx/710/720/722/8xx)"
+      },
+      "host": {
+        "name": "Turnip-v27.0.0-20261224-r2-Banners-AIO.zip",
+        "size": 2374990,
+        "sha256": "f0d25ebaaf48fc67649dd6ab077119a9102a82bf3969815718efb37ab444486e",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Banners-AIO.zip"
+      },
+      "guest": {
+        "name": "Turnip-v27.0.0-20261224-r2-Banners-AIO-Linux.zip",
+        "size": 3326573,
+        "sha256": "ca63691b75db35959f8b8e2040600b719c279102e2cdc05237e02fe0cbd1ec1d",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Banners-AIO-Linux.zip"
+      }
+    }
+  }
+}
