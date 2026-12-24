@@ -3,7 +3,7 @@
   "upstreamRepo": "The412Banner/Banners-Turnip",
   "mirrorRepo": "andTDWF/uproot-turnip",
   "tag": "v27.0.0-20261224-r2",
-  "generatedAt": "2026-12-24T18:28:05Z",
+  "generatedAt": "2026-12-24T18:39:22Z",
   "variants": {
     "Standard": {
       "slug": "standard",
@@ -21,6 +21,12 @@
         "size": 3221744,
         "sha256": "d3d0bbf9118fe986151d543e9efc0354a3c16edda441f2bf48de79fec4b52674",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Linux.zip"
+      },
+      "wayland": {
+        "name": "Turnip-v27.0.0-20261224-r2-Wayland.zip",
+        "size": 3564272,
+        "sha256": "2d1cbe013dd6951406ee51ca71045c381985bb183f10c40a968e19e9115a31af",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Wayland.zip"
       }
     },
     "A8xx": {
@@ -39,6 +45,12 @@
         "size": 3308617,
         "sha256": "b36a4e5254745ed13cde89b886446c781bc622fa455b21e4a865ed0aad0d3db0",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-A8xx-Linux.zip"
+      },
+      "wayland": {
+        "name": "Turnip-v27.0.0-20261224-r2-A8xx-Wayland.zip",
+        "size": 3625249,
+        "sha256": "fd02a261f0bcfa10ebb72f017df036a55942bc203c28667afae7e63be08bad69",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-A8xx-Wayland.zip"
       }
     },
     "710-720-Test": {
@@ -57,6 +69,12 @@
         "size": 3221910,
         "sha256": "656319a8a174fa7a5513ea2d4cc90860c923d30177238be7597a59de43697643",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-710-720-Test-Linux.zip"
+      },
+      "wayland": {
+        "name": "Turnip-v27.0.0-20261224-r2-710-720-Test-Wayland.zip",
+        "size": 3564392,
+        "sha256": "2e70a9bbc4eedec79cbb24bf604749604ca0fb1eb12c75b1c15ad4f9f6db66a8",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-710-720-Test-Wayland.zip"
       }
     },
     "8G2-OneUI": {
@@ -75,6 +93,12 @@
         "size": 3221817,
         "sha256": "b7c48385dbdf8d8be51c90c68bda867137d16127f05c0f32a0d7ef82c9c2f25a",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-8G2-OneUI-Linux.zip"
+      },
+      "wayland": {
+        "name": "Turnip-v27.0.0-20261224-r2-8G2-OneUI-Wayland.zip",
+        "size": 3564408,
+        "sha256": "f12b550e36506c5b9e30e615e7a029925cda1f65374dcaf54aafe2362a9ada15",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-8G2-OneUI-Wayland.zip"
       }
     },
     "Banners-AIO": {
@@ -93,6 +117,12 @@
         "size": 3326573,
         "sha256": "ca63691b75db35959f8b8e2040600b719c279102e2cdc05237e02fe0cbd1ec1d",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Banners-AIO-Linux.zip"
+      },
+      "wayland": {
+        "name": "Turnip-v27.0.0-20261224-r2-Banners-AIO-Wayland.zip",
+        "size": 3636415,
+        "sha256": "84e5679575f9a59321ec910ad02db94043bf844296326d12ed2dad80abf04400",
+        "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Banners-AIO-Wayland.zip"
       }
     }
   }
