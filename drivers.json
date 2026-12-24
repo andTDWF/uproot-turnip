@@ -3,7 +3,7 @@
   "upstreamRepo": "The412Banner/Banners-Turnip",
   "mirrorRepo": "andTDWF/uproot-turnip",
   "tag": "v27.0.0-20261224-r2",
-  "generatedAt": "2026-12-24T15:43:28Z",
+  "generatedAt": "2026-12-24T18:28:05Z",
   "variants": {
     "Standard": {
       "slug": "standard",
@@ -12,14 +12,14 @@
       },
       "host": {
         "name": "Turnip-v27.0.0-20261224-r2.zip",
-        "size": 1569964,
-        "sha256": "d7b8a7e56e24e7c3b14b2ca20fe532eafbd7016f1d4281e6ddd72a2eb0feb1fd",
+        "size": 2643129,
+        "sha256": "26f0c0c22892a819bf0a0ae4b752c22ab9087412ebc71d92c2a6f37a277d92b8",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2.zip"
       },
       "guest": {
         "name": "Turnip-v27.0.0-20261224-r2-Linux.zip",
-        "size": 2136417,
-        "sha256": "046f9aec46528247ca31f017d5cebe35aba485b9d133915472853c4ff7c8b947",
+        "size": 3221744,
+        "sha256": "d3d0bbf9118fe986151d543e9efc0354a3c16edda441f2bf48de79fec4b52674",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Linux.zip"
       }
     },
@@ -84,8 +84,8 @@
       },
       "host": {
         "name": "Turnip-v27.0.0-20261224-r2-Banners-AIO.zip",
-        "size": 2374990,
-        "sha256": "f0d25ebaaf48fc67649dd6ab077119a9102a82bf3969815718efb37ab444486e",
+        "size": 2713854,
+        "sha256": "905e56d9e67b31fc08427756622a3fdfecd48be889243c4561bf748055a9a7e5",
         "url": "https://github.com/andTDWF/uproot-turnip/releases/download/v27.0.0-20261224-r2/Turnip-v27.0.0-20261224-r2-Banners-AIO.zip"
       },
       "guest": {
